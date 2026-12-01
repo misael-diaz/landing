@@ -158,6 +158,10 @@ $(BLOGS_SO): $(BLOGS_CXX)
 	@mkdir -p modules
 	$(CC) $(CCOPT) -fPIC -shared $(BLOGS_CXX) -o $(BLOGS_SO)
 
+$(BLOG_SAT_SO): $(BLOG_SAT_CXX)
+	@mkdir -p modules
+	$(CC) $(CCOPT) -fPIC -shared $(BLOG_SAT_CXX) -o $(BLOG_SAT_SO)
+
 $(ROOT_SO): $(ROOT_CXX)
 	@mkdir -p modules
 	$(CC) $(CCOPT) -fPIC -shared $(ROOT_CXX) -o $(ROOT_SO)

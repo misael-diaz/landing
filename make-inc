@@ -65,6 +65,7 @@ MICROFIREWORKSPHOTOCATALYSIS_CXX = microfireworksPhotoCatalysis.cpp
 MICROFIREWORKS_POSITION_VELOCITY_CXX = microfireworksPositionVelocity.cpp
 MICROFIREWORKS_CXX = microfireworks.cpp
 PRESENTATIONS_CXX = presentations.cpp
+BLOG_SAT_CXX = blogsat.cpp
 BLOGS_CXX = blogs.cpp
 ROOT_CXX = root.cpp
 
@@ -101,6 +102,7 @@ MICROFIREWORKS_RADIAL_POSITION_VELOCITY_PLOT_SO = modules/microfireworksRadialPo
 MICROFIREWORKSPHOTOCATALYSIS_SO = modules/microfireworksPhotoCatalysis.so
 MICROFIREWORKS_SO = modules/microfireworks.so
 PRESENTATIONS_SO = modules/presentations.so
+BLOG_SAT_SO = modules/blogsat.so
 BLOGS_SO = modules/blogs.so
 ROOT_SO = modules/root.so
 
@@ -139,6 +141,7 @@ MODULES = $(FAVICON_SO) \
 	  $(MICROFIREWORKS_RADIAL_POSITION_VELOCITY_PLOT_SO) \
 	  $(MICROFIREWORKS_SO) \
 	  $(PRESENTATIONS_SO) \
+	  $(BLOG_SAT_SO) \
 	  $(BLOGS_SO) \
 	  $(ROOT_SO)
 
