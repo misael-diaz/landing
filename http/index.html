@@ -941,6 +941,12 @@ STEM:
 	text = ("english" == this.value)? LinuxMintUpdateEnglish : LinuxMintUpdateSpanish;
 	replaceInnerText(LinuxMintUpdate, text);
 
+	const SAT = document.getElementById("sat-short-text");
+	const SATEnglish = "Solves Hard SAT Problems";
+	const SATSpanish = "Soluciones de problemas difíciles del SAT";
+	text = ("english" == this.value)? SATEnglish : SATSpanish;
+	replaceInnerText(SAT, text);
+
 	const matlab = document.getElementById("matlab-short-text");
 	const matlabEnglish = "Workshop for engineering students";
 	const matlabSpanish = "Taller de soluciones computacionales para estudiantes de ingeniería";
@@ -1912,6 +1918,24 @@ STEM:
 	      </a>
 	      <span id="matlab-short-text">
 		Workshop for engineering students
+	      </span>
+	    </div>
+	  </li>
+	  <li class="dropdown-item">
+	    <img
+	      class="banner"
+	      loading="eager"
+	      src="https://avatars.githubusercontent.com/u/20134959"
+	      alt="shows brand logo, a Janus droplet under shear flow"
+	      height=32px
+	    >
+	    </img>
+	    <div class="dropdown-description">
+	      <a href="/blogs/sat.html">
+		Tackling Hard SAT Problems
+	      </a>
+	      <span id="sat-short-text">
+		Solves hard SAT problems.
 	      </span>
 	    </div>
 	  </li>

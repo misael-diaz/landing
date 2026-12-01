@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8">
+    <meta name="author" content="Misael Díaz-Maldonado">
+    <meta
+      name="description"
+      content="In this blog I demonstrate that hard SAT problems are just easy problems in disguise."
+    >
+    <meta name="viewport" content="width=device-width">
+    <link rel="icon" href="https://avatars.githubusercontent.com/u/20134959"/>
+    <link rel="stylesheet" href="/blogs/style-blogs.css"/>
+    <title>Tackling the SAT Exam</title>
+  </head>
+  <body>
+    <div class="page-layout">
+      <header>
+	<div class="head-wrapper">
+	  <div class="head">
+	    <h1 class="title">Misael Díaz-Maldonado, PhD</h1>
+	    <h2 class="subtitle">
+	      Computational Physicist |
+	      Chemical Engineer |
+	      Software Developer |
+	      STEM Educator
+	    </h2>
+	  </div>
+	  <a href="/">
+	    <div class="logo">
+	      <img
+		class="brand brand-effect"
+		loading="eager"
+		src="https://avatars.githubusercontent.com/u/20134959"
+		alt="shows brand logo, a Janus droplet under shear flow"
+	      >
+	      </img>
+	    </div>
+	  </a>
+	</div>
+	<ul class="breadcrumbs">
+	  <li>
+	    <div style="display: flex; flex-wrap: nowrap; flex-direction: row; align-items: center">
+	      <a class="crumb" href="/blogs">
+		Blogs
+	      </a>
+	      <pre style="display: inline"> &gt; </pre>
+	    </div>
+	  </li>
+	    <li>
+	      <a class="crumb" href="/blogs/sat.html">
+		Tackling the SAT Exam
+	      </a>
+	    </li>
+	</ul>
+      </header>
+      <div class="content-layout">
+	<nav>
+	  <h2>Contents</h2>
+	  <ul class="panel">
+	    <li class="panel-item">
+	      <a class="panel-text" href="#tackling_the_sat_exam">
+		Tackling the SAT Exam
+	      </a>
+	    </li>
+	    <li class="panel-item">
+	      <a class="panel-text" href="#arithmetic_sequence">
+		Arithmetic Sequence
+	      </a>
+	    </li>
+	  </ul>
+	</nav>
+	<article>
+	  <h1 id="tackling_the_sat_exam">
+	    Tackling the SAT Exam
+	  </h1>
+	  <section>
+	    <p>
+	      In this blog you will see that "hard" SAT problems are actually problems
+	      that you are familiarized with but in disguise.
+	      Even if you feel that this cannot
+	      be true, it helps to start changing your mindset about that. During
+	      the exam you don't want to wrestle with the idea that the problems
+	      that you will encounter are mostly hard problems.
+	    </p>
+	  </section>
+	  <h2 id="hard_problems">
+	    <em>Hard</em> Problems
+	  </h2>
+	  <section>
+	    <p>
+	      Let's look at some example <em>hard</em> problems so that you can see that
+	      they are just problems that you have solved before but they are being
+	      presented as if they were difficult problems (it's mostly about your
+	      perception). Only through practice you can get free yourself of the
+	      idea that you will face hard problems.
+	    </p>
+	  </section>
+	  <h3 id="arithmetic_sequence">
+	    Arithmetic Sequence
+	  </h3>
+	  <section>
+	    <p>
+	      Calculate the sum of
+	      the first 20 elements of an arithmetic sequence
+	      whose <em>3rd</em> element is
+	      14 and it's <em>10th</em> element is 49.
+	    </p>
+	    <h4>
+	      Solution
+	    </h4>
+	    <p>
+	      At first glance this problem appears to be a <em>hard</em> problem
+	      because you are given a
+	      brief
+	      block of text that conveys little information (just two data values).
+	      However, you will see that this is yet another problem you have solved
+	      before.
+	    </p>
+	    <p>
+	      It would be tempting to guess the sequence that satisfies the
+	      given conditions but that might prove to be futile and time consuming.
+	      You might recall
+	      that typical arithmetic sequence problems provide
+	      you are usually given enough data elements so that you can
+	      discover the pattern of the sequence and even verify it.
+	      Here you are given two data elements.
+	      This is the first indication that this problem
+	      must be posing as another problem that is even more familiar to you.
+	    </p>
+	    <p>
+	      The hint here is that you are given only two data elements and so
+	      you must be solving for two unknowns in a system of two linear
+	      equations.
+	    </p>
+	    <p>
+	      The difficulty here lies in that the equations were not given to you
+	      explicitly. Hence part of the solution is to formulate these
+	      two equations, and these two equations must be linear equations
+	      because that's the expected level of difficulty for this exam.
+	    </p>
+	    <p>
+	      Based on our analysis so far, let's write down the most likely
+	      expression for the sequence:
+	    </p>
+	    <p style="display: flex; flex-flow: row nowrap; justify-content: center">
+	      <math>
+	      <mi>s</mi>
+	      <mtext>(</mtext>
+	      <mi>i</mi>
+	      <mtext>)</mtext>
+	      <mphantom><mtext>.</mtext></mphantom>
+	      <mtext>=</mtext>
+	      <mphantom><mtext>.</mtext></mphantom>
+	      <mi>A</mi>
+	      <mphantom><mtext>.</mtext></mphantom>
+	      <mi>i</mi>
+	      <mo>+</mo>
+	      <mi>B</mi>
+	      </math>
+	    </p>
+	    <p>
+	      where,
+	      <span><math><mi>s</mi></math></span>
+	      represents the arithmetic sequence and
+	      <span><math><mi>i</mi></math></span>
+	      its index, and both
+	      <span><math><mi>A</mi></math></span>
+	      and
+	      <span><math><mi>B</mi></math></span> must be the two unknown constants
+	      that we must determine.
+	    </p>
+	    <p>
+	      At this point we are just one step away from being able to write down
+	      the system of equations that describe the sequence.
+	      We know that the <em>3rd</em> element of the sequence can be expressed
+	      as
+	      <span>
+		<math>
+		<mi>s</mi>
+		<mtext>(</mtext>
+		<mn>3</mn>
+		<mtext>)</mtext>
+		<mphantom><mtext>.</mtext></mphantom>
+		<mtext>=</mtext>
+		<mphantom><mtext>.</mtext></mphantom>
+		<mn>14</mn>
+		</math>
+	      </span>
+	      and similarly that the <em>10th</em> element of the sequence can be
+	      expressed as
+	      <span>
+		<math>
+		<mi>s</mi>
+		<mtext>(</mtext>
+		<mn>10</mn>
+		<mtext>)</mtext>
+		<mphantom><mtext>.</mtext></mphantom>
+		<mtext>=</mtext>
+		<mphantom><mtext>.</mtext></mphantom>
+		<mn>49</mn>
+		<mtext>.</mtext>
+		</math>
+	      </span>
+	    </p>
+	    <p>
+	      By substitution of the above expressions into the sequence formula
+	      we arrive at the following system of equations:
+	    </p>
+	    <p style="display: flex; flex-flow: row nowrap; justify-content: center">
+	      <math>
+		<mtable>
+		  <mtr>
+		    <mtd>
+		      <mphantom><mtext>0</mtext></mphantom>
+		      <mn>3</mn> <mi>A</mi> <mo>+</mo> <mi>B</mi>
+		      <mphantom><mtext>0</mtext></mphantom>
+		      <mtext>=</mtext>
+		      <mphantom><mtext>0</mtext></mphantom>
+		      <mn>14</mn>
+		    </mtd>
+		  </mtr>
+		  <mtr>
+		    <mtd>
+		      <mn>10</mn> <mi>A</mi> <mo>+</mo> <mi>B</mi>
+		      <mphantom><mtext>0</mtext></mphantom>
+		      <mtext>=</mtext>
+		      <mphantom><mtext>0</mtext></mphantom>
+		      <mn>49</mn>
+		    </mtd>
+		  </mtr>
+		</mtable>
+	      </math>
+	    </p>
+	    <p>
+	      Note that all that we have done is to replace the value of the
+	      sequence that corresponds to its index position into the sequence
+	      formula that we have postulated
+	      <span>
+		<math>
+		  <mi>s</mi>
+		  <mtext>(</mtext>
+		  <mi>i</mi>
+		  <mtext>).</mtext>
+		</math>
+	      </span>
+	    </p>
+	    <p>
+	      The solution to this system of equations is:
+	    </p>
+	    <p style="display: flex; flex-flow: row nowrap; justify-content: center">
+	      <math>
+		<mtable>
+		  <mtr>
+		    <mtd>
+		      <mi>A</mi>
+		      <mphantom><mtext>0</mtext></mphantom>
+		      <mtext>=</mtext>
+		      <mphantom><mtext>0</mtext></mphantom>
+		      <mn>5</mn>
+		    </mtd>
+		    <mtd>
+		      <mphantom><mtext>0</mtext></mphantom>
+		      <mphantom><mtext>0</mtext></mphantom>
+		    </mtd>
+		    <mtd>
+		      <mi>B</mi>
+		      <mphantom><mtext>0</mtext></mphantom>
+		      <mtext>=</mtext>
+		      <mphantom><mtext>0</mtext></mphantom>
+		      <mn>-1</mn>
+		    </mtd>
+		  </mtr>
+		</mtable>
+	      </math>
+	    </p>
+	    <p>
+	      You are encouraged to verify that the values satisfy the sequence at the
+	      given index positions. I hope that at this point you will agree that most
+	      of the initial difficulty of the problem has been dissipated. We have
+	      succeeded in characterizing the sequence with just the given data, all
+	      that we did was guess that the sequence must also be linear and that
+	      is to be expected because those are the problems that you are expected
+	      to solve.
+	    </p>
+	    <p>
+	      Now that you have the expression for the sequence all that you have to
+	      do to provide a solution to the problem is to apply the well known formula
+	      for the sum of a linear sequence:
+	    </p>
+	    <p style="display: flex; flex-flow: row nowrap; justify-content: center">
+	      <math>
+	      <msubsup>
+		<mo>∑</mo>
+		<mn><mi>i=1</mi></mn>
+		<mn><mi>N</mi></mn>
+	      </msubsup>
+	      <mtext>(</mtext>
+	      <mi>A</mi>
+	      <mphantom><mtext>.</mtext></mphantom>
+	      <mi>i</mi>
+	      <mo>+</mo>
+	      <mi>B</mi>
+	      <mtext>)</mtext>
+	      <mphantom><mtext>.</mtext></mphantom>
+	      <mtext>=</mtext>
+	      <mphantom><mtext>.</mtext></mphantom>
+	      <mfrac>
+		<mrow>
+		<mn>1</mn>
+		</mrow>
+		<mrow>
+		<mn>2</mn>
+		</mrow>
+	      </mfrac>
+	      <mi>A</mi>
+	      <mi>N</mi>
+	      <mtext>(</mtext>
+	      <mi>N</mi>
+	      <mo>+</mo>
+	      <mn>1</mn>
+	      <mtext>)</mtext>
+	      <mo>+</mo>
+	      <mi>B</mi>
+	      <mi>N</mi>
+	      <mphantom><mtext>.</mtext></mphantom>
+	      <mtext>=</mtext>
+	      <mphantom><mtext>.</mtext></mphantom>
+	      <mn>1030</mn>
+	      <mtext>,</mtext>
+	      </math>
+	    </p>
+	    <p>
+	      where <span><math><mi>N</mi></math></span> is 20, the number of terms of
+	      the sequence that we have summed.
+	    </p>
+	    <p>
+	      As you can see we have arrived at the sum of the sequence after solving
+	      a system of linear equations and applying the well known formula for the
+	      sum of a linear sequence. What seemed at first to be a <em>hard</em> problem
+	      turned out to be just another problem which requires you to use techniques
+	      that you already know.
+	    </p>
+	  </section>
+	</article>
+      </div>
+    </div>
+  </body>
+</html>
